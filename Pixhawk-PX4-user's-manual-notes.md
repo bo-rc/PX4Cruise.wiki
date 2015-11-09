@@ -15,11 +15,16 @@ Parameters:
 
 ## Inner Loop
 **Inner Loop Control**: PID controllers for Roll Pitch and Yaw.
+* determines the desired `angular speed`
 
 Parameters:
 * `MC_ROLLRATE_P`, `MC_ROLLRATE_I`, `MC_ROLLRATE_D`
 * `MC_PITCHRATE_P`, `MC_PITCHRATE_I`, `MC_PITCHRATE_D`
 * `MC_YAWRATE_P`, `MC_YAWRATE_I`, `MC_YAWRATE_D`
+
+## Pilot inputs
+`MC_XXX_FF` parameter controls how much of user input need to feed forward to the PID controller.
+* `0` means very slow response; `1` means very quick response with potential overshooting.
 
 
 
